@@ -39,5 +39,5 @@ O GitHub Actions (`.github/workflows/build.yml`) compila a cada push e salva o j
 
 ## Estrutura
 
-- `src/main/java/dev/happyspeed/HappySpeedMod.java`: liga as tabelas de loot do mod ao escambo do piglin e aos baús do bastião.
-- `src/main/resources/data/happyspeed/`: encantamento, tabelas de loot e trocas de aldeão (tudo em JSON).
+- `src/main/java/dev/happyspeed/HappySpeedMod.java`: adiciona a chance de livro ao escambo do piglin e aos baús do bastião.
+- `src/main/resources/data/happyspeed/`: encantamento e trocas de aldeão (tudo em JSON).
