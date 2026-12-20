@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "happyspeed",
+  "version": "${version}",
+  "name": "Happy Speed",
+  "description": "Livro de encantamento Happy Speed (níveis 1-3): aumenta a velocidade de voo do Happy Ghast quando colocado na sela (harness).",
+  "authors": ["Ronny"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.happyspeed.HappySpeedMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
